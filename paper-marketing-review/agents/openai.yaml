@@ -1,0 +1,7 @@
+interface:
+  display_name: "Paper Marketing & Review"
+  short_description: "Revise and audit drafted research manuscripts."
+  brand_color: "#2563EB"
+  default_prompt: "用 $paper-marketing-review 修订这份手稿，先列出结果与结论的对应关系，并让我选择结果在文中的作用和交付方式。"
+policy:
+  allow_implicit_invocation: true
